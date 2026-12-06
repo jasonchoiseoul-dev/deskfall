@@ -11,3 +11,4 @@ h2 { font-size: 20px; margin: 32px 0 8px; }
 .card { background: var(--card); border-radius: 14px; padding: 4px 22px 18px; margin-top: 16px; }
 a { color: var(--accent); }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+.shot { width: 100%; border-radius: 12px; margin: 8px 0 8px; box-shadow: 0 8px 28px rgba(0,0,0,.18); }
